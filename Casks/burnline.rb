@@ -1,6 +1,6 @@
 cask "burnline" do
-  version "1.9"
-  sha256 "019759b94447c6da9da700d4c767b14543bc34b0ce52b7957ac33c5993fda9cf"
+  version "1.10"
+  sha256 "655d047e4a14a55ce17d33bfcaa56e2531e6400d82bc77d6822fcb3b379a9e58"
 
   url "https://github.com/Stixum/Burnline/releases/download/v#{version}/Burnline.dmg"
   name "Burnline"
